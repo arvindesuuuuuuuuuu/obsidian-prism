@@ -1,0 +1,21 @@
+# Runtime & host-specific state
+.daemon.pid
+.cdp-port
+.patched-shortcuts.json
+.relaunch-prompt-state.json
+config.json
+repo-meta.json
+daemon.log
+*.log
+*.tmp
+
+# Python & Node artifacts
+__pycache__/
+**/__pycache__/
+*.pyc
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,1552 @@
+{
+  "schemaVersion": 2,
+  "layoutVersion": 2,
+  "version": "1.0.8",
+  "protectedUserPaths": [
+    "config.json",
+    "project-partitions.json",
+    "custom.css",
+    ".bundle-cache.json",
+    ".bundle-cache/",
+    ".daemon.pid",
+    ".watch.pid",
+    ".relaunch-prompt-state.json",
+    ".pending-restore-run-in-bg.json",
+    "repo-meta.json",
+    "wallpapers/",
+    "backups/"
+  ],
+  "purgeDataFiles": [
+    "obsidian-prism-config.backup.json",
+    "obsidian-prism-thought.json",
+    "obsidian-prism-thought-cache.json",
+    "obsidian-prism-usage-rollup-cache.json",
+    "obsidian-prism-storage-guard-state.json",
+    "obsidian-prism-sidebar.json",
+    "obsidian-prism-sidebar.json.lock",
+    "obsidian-prism-wallpaper.json",
+    "obsidian-prism-suggester.json"
+  ],
+  "obsoletePaths": [
+    "CONTRIBUTORS.md",
+    "src/channels/inject-runtime-channels.cjs",
+    "tools/patch-asar.cjs",
+    "vendor/swarm-prism/index.js",
+    "vendor/swarm-prism/swarm-assets.js",
+    "vendor/swarm-prism/swarm-i18n.js",
+    "vendor/swarm-prism/swarm-prism.css",
+    "vendor/swarm-prism/swarm-runtime.js",
+    "vendor/wallpaper/studio-ui/index.html",
+    "vendor/wallpaper/studio-ui/studio.css",
+    "vendor/wallpaper/studio-ui/studio.js",
+    "vendor/wallpaper/wallpaper-hud.js",
+    "vendor/wallpaper/wallpaper-procedural.js"
+  ],
+  "files": [
+    {
+      "path": "animated-icons.js",
+      "scope": "plugin",
+      "sha256": "362881c159f5f2bd548107d145e9f159d8052ae08820fa570922309c31890d1a",
+      "size": 16441,
+      "required": true
+    },
+    {
+      "path": "assets/brand-mark-svg.js",
+      "scope": "plugin",
+      "sha256": "005f59ea4f58dbc6e6844fdb91663b3c264069cad03dd5920290a123ab798940",
+      "size": 3976,
+      "required": true
+    },
+    {
+      "path": "assets/logo.svg",
+      "scope": "plugin",
+      "sha256": "660f972037d73d6048392e91827b36eb91c71e923c4a0a15b59e588251961cbe",
+      "size": 5213,
+      "required": true
+    },
+    {
+      "path": "cdp.js",
+      "scope": "plugin",
+      "sha256": "19e17f5fc5694ec69772decac153006c979fc7315a9176757c0cf0ab246d4902",
+      "size": 13584,
+      "required": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "scope": "plugin",
+      "sha256": "0ed961691eccc5d663ae9c2670a668efae91050f295675d01b2b0c5822988861",
+      "size": 117957,
+      "required": true
+    },
+    {
+      "path": "config.example.json",
+      "scope": "plugin",
+      "sha256": "67ade6ffabb95760fa1430cd71dff7fd4b65bbb407daf974733aa201e2bd4817",
+      "size": 1422,
+      "required": true
+    },
+    {
+      "path": "config.json",
+      "scope": "plugin",
+      "sha256": "67ade6ffabb95760fa1430cd71dff7fd4b65bbb407daf974733aa201e2bd4817",
+      "size": 1422,
+      "required": true
+    },
+    {
+      "path": "context-menu-btw.js",
+      "scope": "plugin",
+      "sha256": "6fbef8b8a6b939874e1e6c395affb1cb93c9d44638fde42108d77b218df7f247",
+      "size": 28477,
+      "required": true
+    },
+    {
+      "path": "conv-aura.js",
+      "scope": "plugin",
+      "sha256": "4270cf02f203e65486a1aef673762a55cc4a5ff2d516c156ef9b57d28bde01d0",
+      "size": 45086,
+      "required": true
+    },
+    {
+      "path": "crystal-prism-core.js",
+      "scope": "plugin",
+      "sha256": "b60ac21e80c0eb243852453bf20c06c4cf300e4add426621b7ead724528ce5ec",
+      "size": 46560,
+      "required": true
+    },
+    {
+      "path": "dual-mascot-rig.js",
+      "scope": "plugin",
+      "sha256": "9bddc7a044c07881080760eed4eb7b26ae76690079513207d0e232c25f86aa01",
+      "size": 227883,
+      "required": true
+    },
+    {
+      "path": "home-ripple-host.js",
+      "scope": "plugin",
+      "sha256": "f7b840ad5242ba58bd6504f3adaa17573d1f084599b780e7f560bae9a784feab",
+      "size": 32827,
+      "required": true
+    },
+    {
+      "path": "home-studio-panel.js",
+      "scope": "plugin",
+      "sha256": "29b9a8846bfaf9addd741fed65f45bb587bcb4394faa7ee756fedcdbb0e7abd4",
+      "size": 57400,
+      "required": true
+    },
+    {
+      "path": "host-workbench-enhancer.js",
+      "scope": "plugin",
+      "sha256": "416ef899172ca5242ce903b59d86a80ad02abdbf82c5895508a815f93bb68c78",
+      "size": 84478,
+      "required": true
+    },
+    {
+      "path": "i18n-core.js",
+      "scope": "plugin",
+      "sha256": "5a29b88b47f8599a32360b7efe7bde1588802ea5472d6e7daaf76f7d794fa68b",
+      "size": 4713,
+      "required": true
+    },
+    {
+      "path": "i18n-locales.js",
+      "scope": "plugin",
+      "sha256": "83e9ec75fbb6cd46b0edf91b5594b26c2b44dd6880db26e2b03b01fbaa031fb0",
+      "size": 125656,
+      "required": true
+    },
+    {
+      "path": "inject.js",
+      "scope": "plugin",
+      "sha256": "cb4cee50b804e889af600c3b19a09e65ba113eca73d238f1d47dea20180c7fe0",
+      "size": 62505,
+      "required": true
+    },
+    {
+      "path": "LICENSE",
+      "scope": "plugin",
+      "sha256": "ebdc0e5b7005f8b7597d69cdbf3d11a57d7c8b8fce39236e62e8b90882f4875c",
+      "size": 35153,
+      "required": true
+    },
+    {
+      "path": "model-glyph-crystal.js",
+      "scope": "plugin",
+      "sha256": "a2336e3ebe1d99477fe6fcb33dfac7cd3cbe85ae1d5401cdb18875656f6c06de",
+      "size": 31924,
+      "required": true
+    },
+    {
+      "path": "motion-engine.js",
+      "scope": "plugin",
+      "sha256": "0ae75ab3d6132db64f21ea680a29b318a25c1bb38f2095bf11689c4970f08832",
+      "size": 18958,
+      "required": true
+    },
+    {
+      "path": "package.json",
+      "scope": "plugin",
+      "sha256": "94eec807e3057b548d454fabf3b2989a8a2fc9ea4faa5d7bf6a2ba77674398af",
+      "size": 1668,
+      "required": true
+    },
+    {
+      "path": "plugin.json",
+      "scope": "plugin",
+      "sha256": "7aac79acab8ed9514cb2417e239d0787d74b0aa0295ebfd06969829bce05c0ea",
+      "size": 284,
+      "required": true
+    },
+    {
+      "path": "prism-rim-canvas.js",
+      "scope": "plugin",
+      "sha256": "1671e19984239ed0c46009f0382b8f1d15de949ae391e900aa9120d8af5b2f67",
+      "size": 37479,
+      "required": true
+    },
+    {
+      "path": "pulse-vial-bridge.js",
+      "scope": "plugin",
+      "sha256": "740704352c12d63d08f132f72d5a2f3f433d5f6fff01a8aab4d81ba96cba0de1",
+      "size": 30970,
+      "required": true
+    },
+    {
+      "path": "README.en.md",
+      "scope": "plugin",
+      "sha256": "ccfec4edbbf927d3d3f566ee9cfbcac83ce01c2bfd3ea0906f0940cbbee491c9",
+      "size": 736,
+      "required": true
+    },
+    {
+      "path": "README.md",
+      "scope": "plugin",
+      "sha256": "ac902255fa368647ef46332fd27d017320ab4a38fdd87bdc4ecd1ae737bc134e",
+      "size": 37827,
+      "required": true
+    },
+    {
+      "path": "remove.js",
+      "scope": "plugin",
+      "sha256": "5342bf6b2538290e9974fa812d77dfc935fcf1ea5d76013dec2f54613f12a309",
+      "size": 14565,
+      "required": true
+    },
+    {
+      "path": "ripple-core.js",
+      "scope": "plugin",
+      "sha256": "0b1674eadf60343112b7896464d33e6962ac2ab17fdf628b063d66e2bed973b2",
+      "size": 107358,
+      "required": true
+    },
+    {
+      "path": "settings-panel.js",
+      "scope": "plugin",
+      "sha256": "913abe7490dd98ad3a42f891325699d028a91a786b8661ce45babd647db9108e",
+      "size": 185818,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/addon-registry.mjs",
+      "scope": "plugin",
+      "sha256": "9cf28ec1b334a4829f6fd80b986d92ce067ff92ce66eb1bd31c408359ef10886",
+      "size": 44160,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/conversation-archive.mjs",
+      "scope": "plugin",
+      "sha256": "b5ff042294936e2f8c0e4d6d0dc2d4a046062caeb4e0a0aaf68bcf70cc7caaf2",
+      "size": 139074,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/gomemlimit-service.mjs",
+      "scope": "plugin",
+      "sha256": "d3a5ed42848de7ae357c7bff02a580fde0d586e1c5a4f7150cfabd53c137c106",
+      "size": 12165,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/main.mjs",
+      "scope": "plugin",
+      "sha256": "7919de469cee76f3f161117bf9e76a3c2a9188c2e007b4e9b2a7858c76cfa468",
+      "size": 3791,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/redact.mjs",
+      "scope": "plugin",
+      "sha256": "d12775eb5667dbf4c8afa125edec4a2080813213dbeab87a0c3374e17e0e4df5",
+      "size": 2019,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/sensitive-path-rules.json",
+      "scope": "plugin",
+      "sha256": "130eb59ffa7d7ab01891abc74f3ac22da0317bf53437cd5309264d24f612a486",
+      "size": 1814,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/sidecar.json",
+      "scope": "plugin",
+      "sha256": "910a09beec3162d669a9f1b16c5a58d862a3214f6c9373a7fae3569116f9610b",
+      "size": 290,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/storage-guard-ui.mjs",
+      "scope": "plugin",
+      "sha256": "109cbee0050dea6f9c37a8b11cb1e45395783de5c22ea3e1a1b4c6b1d915a092",
+      "size": 13677,
+      "required": true
+    },
+    {
+      "path": "sidecars/daemon/update-service.mjs",
+      "scope": "plugin",
+      "sha256": "e19c532002b054f3da98e633803ab87d50ce5064c7b3566bcf7e84ab4e1678fb",
+      "size": 27668,
+      "required": true
+    },
+    {
+      "path": "smooth-caret.js",
+      "scope": "plugin",
+      "sha256": "2c2a94b0bab5f28b7d6b05400bfa2bec7c9ac6ca20e128ae2b4895abb8742de8",
+      "size": 17401,
+      "required": true
+    },
+    {
+      "path": "src/cdp/partitions-binding.cjs",
+      "scope": "plugin",
+      "sha256": "b7b8471f020d08c454026370fdf3e9fcb56052d107afa45efaf8605a0f416b57",
+      "size": 5063,
+      "required": true
+    },
+    {
+      "path": "src/cdp/transport.cjs",
+      "scope": "plugin",
+      "sha256": "6847804195dcff8d37f27dc0d1df7538791f080950c0c5f79be57de151cb02e8",
+      "size": 9877,
+      "required": true
+    },
+    {
+      "path": "src/channels/builders-addons.cjs",
+      "scope": "plugin",
+      "sha256": "dcd2761c56ddbec068091e0305456a52997137b385afecc192785edf04e02cca",
+      "size": 38122,
+      "required": true
+    },
+    {
+      "path": "src/channels/builders-core.cjs",
+      "scope": "plugin",
+      "sha256": "87e570f14272fc988db8efba9554a42d2de38d6b8460e32d709679523162db40",
+      "size": 25402,
+      "required": true
+    },
+    {
+      "path": "src/channels/builders-i18n.cjs",
+      "scope": "plugin",
+      "sha256": "a7585ecc9646e76c26c246775bc87c3f7fb86ca12eecbd195b3895d3eff216f6",
+      "size": 18406,
+      "required": true
+    },
+    {
+      "path": "src/channels/builders-runtime.cjs",
+      "scope": "plugin",
+      "sha256": "578acefeb3c595168c4860a065b1d4c422ebd373f0f4fe226998540663153de0",
+      "size": 27288,
+      "required": true
+    },
+    {
+      "path": "src/channels/builders-studio.cjs",
+      "scope": "plugin",
+      "sha256": "29b01c757ae913e1e5b94ecb70fa129045bd9ec9943a048a5db1bc41bedcbe79",
+      "size": 35567,
+      "required": true
+    },
+    {
+      "path": "src/channels/channel-teardowns.cjs",
+      "scope": "plugin",
+      "sha256": "656c329a9d5b74d1beb935c036609780e086cdfa532e15f7eae5734a180de994",
+      "size": 24808,
+      "required": true
+    },
+    {
+      "path": "src/channels/host-guard.cjs",
+      "scope": "plugin",
+      "sha256": "5d43f81db098a33a8659c608e1d8f88f81fa5ee7df029349656ea01c00e31fe6",
+      "size": 5830,
+      "required": true
+    },
+    {
+      "path": "src/channels/registry.cjs",
+      "scope": "plugin",
+      "sha256": "1f62b6fd9cb89f60008716adacd1fb3d614909e05b3ccaf69129dd468f7f148c",
+      "size": 34298,
+      "required": true
+    },
+    {
+      "path": "src/channels/teardown.cjs",
+      "scope": "plugin",
+      "sha256": "981a926d6a02a904b2558b044fd131d0e0123fe9fb35ad00b07b0ce9fa85bf80",
+      "size": 25309,
+      "required": true
+    },
+    {
+      "path": "src/compat/host-selectors.cjs",
+      "scope": "plugin",
+      "sha256": "b1636a5ce1bcb55b53782e179a25b110d6bb1d5e5a0d68137383b27e273f55f7",
+      "size": 15047,
+      "required": true
+    },
+    {
+      "path": "src/compiler/bundle-cache-io.cjs",
+      "scope": "plugin",
+      "sha256": "89c7b4636abbdc36d6e541454d341b961088a570c99befad9911d7d88edf866a",
+      "size": 29710,
+      "required": true
+    },
+    {
+      "path": "src/compiler/bundle-cache.cjs",
+      "scope": "plugin",
+      "sha256": "fc61f8e3a5cf0d520472cc7264f5c21251f580aa0c9fbd5d3137f73ddb41a696",
+      "size": 23449,
+      "required": true
+    },
+    {
+      "path": "src/compiler/cache-validate.cjs",
+      "scope": "plugin",
+      "sha256": "defa6ff4e510c176ba19cf376d87d8465fd4ce4b5614f8fb27edaa06af35eb9e",
+      "size": 11126,
+      "required": true
+    },
+    {
+      "path": "src/compiler/ch1-bundle.cjs",
+      "scope": "plugin",
+      "sha256": "1b9618313ae868b0f29c9346b186589513c8fa9f2464cbdf98a3a19572d98b33",
+      "size": 13147,
+      "required": true
+    },
+    {
+      "path": "src/compiler/ch1-templates.cjs",
+      "scope": "plugin",
+      "sha256": "03d2408837b82e22d1beb13fead5e01b65ec8b79fc03c5782dc0b24af10aa0b6",
+      "size": 32163,
+      "required": true
+    },
+    {
+      "path": "src/compiler/css-flatten.cjs",
+      "scope": "plugin",
+      "sha256": "19c020ac49cf4bb0b246e339b40fb0404c8a1afefc31d6692213fff44e7d1ba2",
+      "size": 24963,
+      "required": true
+    },
+    {
+      "path": "src/compiler/css-pack.cjs",
+      "scope": "plugin",
+      "sha256": "8439574e4736028d9fd49b3bad7c7adb42d87c0b2fd878ddd997fd046373316b",
+      "size": 30764,
+      "required": true
+    },
+    {
+      "path": "src/compiler/glsl-minifier.cjs",
+      "scope": "plugin",
+      "sha256": "3b2adb43cf0484e454148f996aa07e68086c66700774946b4d5a51b4724c9846",
+      "size": 11136,
+      "required": true
+    },
+    {
+      "path": "src/compiler/js-mangler-passes.cjs",
+      "scope": "plugin",
+      "sha256": "bc148d0b9958ea9fb9747093af290aefb399a9d5a62eb68ce68d926b47576878",
+      "size": 8744,
+      "required": true
+    },
+    {
+      "path": "src/compiler/js-mangler.cjs",
+      "scope": "plugin",
+      "sha256": "2b639e0388a4c702000eeebbcad17a5989dfcc262f7b44353b61b4ce02b44fcc",
+      "size": 22346,
+      "required": true
+    },
+    {
+      "path": "src/compiler/js-serializer.cjs",
+      "scope": "plugin",
+      "sha256": "1cab1089538c19ca33edea322e2a2d7ca55c7a63e2aa9d1c3386952c9d12e167",
+      "size": 16998,
+      "required": true
+    },
+    {
+      "path": "src/compiler/js-string-pool.cjs",
+      "scope": "plugin",
+      "sha256": "c8fff28f2b8a7946007c00091d6e34dc9f4877cbd37b0d352e7b418e0d7ec44d",
+      "size": 17509,
+      "required": true
+    },
+    {
+      "path": "src/compiler/js-tokenizer.cjs",
+      "scope": "plugin",
+      "sha256": "0e3718eaf6148061d5f9ff5a60026ed5ea4fbb35cd3995219378efaec7595d58",
+      "size": 12967,
+      "required": true
+    },
+    {
+      "path": "src/compiler/part-preprocess.cjs",
+      "scope": "plugin",
+      "sha256": "8ad39625e1bd426f90d5b3a8c23b26bde303ba2108f2560897f67ee2266f344a",
+      "size": 19719,
+      "required": true
+    },
+    {
+      "path": "src/config/schema.cjs",
+      "scope": "plugin",
+      "sha256": "5b00ee11248a987c3eb61a12f078b62095139919a7d66771b6f8d8cbe22c2d3e",
+      "size": 16115,
+      "required": true
+    },
+    {
+      "path": "src/config/store.cjs",
+      "scope": "plugin",
+      "sha256": "9601083521c251c796c1fa16c1f8f4f9f9cca50f30b6fd23e30ebabed9c0f8b0",
+      "size": 6808,
+      "required": true
+    },
+    {
+      "path": "src/daemon/browser-discovery.mjs",
+      "scope": "plugin",
+      "sha256": "35f58d360222e09ea528eb44aa2b26172db34fb7e3afe9707cac97e4beefdc25",
+      "size": 9808,
+      "required": true
+    },
+    {
+      "path": "src/daemon/channel-coordinator.mjs",
+      "scope": "plugin",
+      "sha256": "15c716c3b9b142b4b2172fff17a607ee02be713da488a2c6b46e8fa5004ab5bc",
+      "size": 7590,
+      "required": true
+    },
+    {
+      "path": "src/daemon/channel-orchestrator.mjs",
+      "scope": "plugin",
+      "sha256": "d00b4a88c7fc54fd9ec40219e47eefa3a6f76c82454f9eea87fe9063218676ed",
+      "size": 30476,
+      "required": true
+    },
+    {
+      "path": "src/daemon/channel-services.mjs",
+      "scope": "plugin",
+      "sha256": "1214c59b4ca33aee999cea90ee8c7631fb189b3b110bc99c85bb4ecc8df1c338",
+      "size": 8690,
+      "required": true
+    },
+    {
+      "path": "src/daemon/channel-sync-engine.mjs",
+      "scope": "plugin",
+      "sha256": "4ff68c7f7f899bc430d06b095d9a5f01130c024b2134557642caa27bd8d293d3",
+      "size": 38016,
+      "required": true
+    },
+    {
+      "path": "src/daemon/compile-cache-guard.mjs",
+      "scope": "plugin",
+      "sha256": "c78520440052a6600d2b3d2473eb0e741a61476bc5723d139e26734246f66ac5",
+      "size": 13344,
+      "required": true
+    },
+    {
+      "path": "src/daemon/constants.mjs",
+      "scope": "plugin",
+      "sha256": "c03f466c698c6cffc3f2c84e7a3db418a211da3c0b66c820cc3bbcd45605bebf",
+      "size": 7051,
+      "required": true
+    },
+    {
+      "path": "src/daemon/daemon-compat-props.mjs",
+      "scope": "plugin",
+      "sha256": "d7ba349aaa6816f4c169db87d0b63bf2034eecfe653e0a539050b4b94e6fa920",
+      "size": 27577,
+      "required": true
+    },
+    {
+      "path": "src/daemon/daemon-loop.mjs",
+      "scope": "plugin",
+      "sha256": "e9036e79c305055bd2a6a3b4ce00ee0953331b5a15a106001e3fa828b6aff91f",
+      "size": 25636,
+      "required": true
+    },
+    {
+      "path": "src/daemon/fs-atomic.mjs",
+      "scope": "plugin",
+      "sha256": "11718d7db2d585b99e3f3cb68da395d6a9819e20df4abd880947aff5b6cce687",
+      "size": 9317,
+      "required": true
+    },
+    {
+      "path": "src/daemon/index.mjs",
+      "scope": "plugin",
+      "sha256": "16eb04cd0406f642cf60260edc76880c17d8323d9cf63fba6d95187ed26711bd",
+      "size": 33042,
+      "required": true
+    },
+    {
+      "path": "src/daemon/inline-diff-filter.mjs",
+      "scope": "plugin",
+      "sha256": "3b060eaacafe4e9c04f17b9fbcd7ef1e3e4c091f1f0892c386960dcd119d4629",
+      "size": 21886,
+      "required": true
+    },
+    {
+      "path": "src/daemon/inline-diff-service.mjs",
+      "scope": "plugin",
+      "sha256": "c485cbde1e8fdef0cce24fd0caea449d356360ff19137151eb416b63dcdeb89f",
+      "size": 30890,
+      "required": true
+    },
+    {
+      "path": "src/daemon/logger.mjs",
+      "scope": "plugin",
+      "sha256": "209d9274b61b7d35aad100520a3e43941686464c3b451af1a475ac24f6eb6007",
+      "size": 6132,
+      "required": true
+    },
+    {
+      "path": "src/daemon/metrics-delta.mjs",
+      "scope": "plugin",
+      "sha256": "614dca132383f4207be7389b43c3b9b659cd9b4cd8c86510477979773e35789d",
+      "size": 5655,
+      "required": true
+    },
+    {
+      "path": "src/daemon/pid-lock.mjs",
+      "scope": "plugin",
+      "sha256": "12e57702507e27ab292dd1423471fd216f7ffaaa94b8d86c8d2e1a7534392cbd",
+      "size": 13141,
+      "required": true
+    },
+    {
+      "path": "src/daemon/project-partitions-rpc.mjs",
+      "scope": "plugin",
+      "sha256": "7d252b0bcff43a7cbe39381e3896e3f359fa5190a402ad2d986cde90da6b1ca7",
+      "size": 3618,
+      "required": true
+    },
+    {
+      "path": "src/daemon/quota-guard.mjs",
+      "scope": "plugin",
+      "sha256": "12855fb564536afb353b8b7bc0028c0c21782813c00eaa71c34052c0f5704437",
+      "size": 3178,
+      "required": true
+    },
+    {
+      "path": "src/daemon/relaunch-guard.mjs",
+      "scope": "plugin",
+      "sha256": "bebb0e1f068ec7dc40bee0ab50c4ee992d4d9614b0f82c93873c76da629d0b93",
+      "size": 9700,
+      "required": true
+    },
+    {
+      "path": "src/daemon/repo-update-coordinator.mjs",
+      "scope": "plugin",
+      "sha256": "7074493af09344e23ae292b3b3cc9655353ab620f01ea10c5ef7d636210c824c",
+      "size": 25658,
+      "required": true
+    },
+    {
+      "path": "src/daemon/rpc-dispatcher.mjs",
+      "scope": "plugin",
+      "sha256": "19522224a28dddc788182fd4e0d80c9c8f4fcf73f0dc11b4b880460535fc97c7",
+      "size": 37059,
+      "required": true
+    },
+    {
+      "path": "src/daemon/session-fsm.mjs",
+      "scope": "plugin",
+      "sha256": "4c5f54d178482293169de45783011e360ba87906f88c3a0924fc8b6f2b29c754",
+      "size": 16580,
+      "required": true
+    },
+    {
+      "path": "src/daemon/session-heal-channels.mjs",
+      "scope": "plugin",
+      "sha256": "ff3400968795313149281170d23c5c45698f0a69a7742c8f587d9ebf6363eb83",
+      "size": 13025,
+      "required": true
+    },
+    {
+      "path": "src/daemon/session-heal.mjs",
+      "scope": "plugin",
+      "sha256": "9f8d41a864af505c744185caeb11bd41cc750c39a8560653abecfb6165ecf387",
+      "size": 10369,
+      "required": true
+    },
+    {
+      "path": "src/daemon/session-registry.mjs",
+      "scope": "plugin",
+      "sha256": "f216f9bd7d6651a83bf198f462d559ce1180cead8790f5b4dce59f7d3ae10959",
+      "size": 21702,
+      "required": true
+    },
+    {
+      "path": "src/daemon/storage-guard-actions.mjs",
+      "scope": "plugin",
+      "sha256": "c85b2eb6d35c48c1ebca17e018e61bb0b11c8ea78f5fa2684d8c2db085272c75",
+      "size": 31815,
+      "required": true
+    },
+    {
+      "path": "src/daemon/storage-guard-coordinator.mjs",
+      "scope": "plugin",
+      "sha256": "8ab47ce7847b3ee195c20a901c39bad8a5fab9af252341fcb49be0154831629d",
+      "size": 23740,
+      "required": true
+    },
+    {
+      "path": "src/daemon/swarm-session-manager.mjs",
+      "scope": "plugin",
+      "sha256": "ea9736d2dea4f807a0b3660be300c33925e80e26e53b8ca7d1378d49b2ea27ff",
+      "size": 23039,
+      "required": true
+    },
+    {
+      "path": "src/daemon/telemetry-cache.mjs",
+      "scope": "plugin",
+      "sha256": "9a6175a8d93eedf46a55d1167352e35af23184bb4715bbf04e930f7b1d2e4aa7",
+      "size": 22726,
+      "required": true
+    },
+    {
+      "path": "src/daemon/telemetry-scope.mjs",
+      "scope": "plugin",
+      "sha256": "4baa45eb21a673a3caa6dd7e97a915f97326b049ea811b843863b53a6e4129fa",
+      "size": 16786,
+      "required": true
+    },
+    {
+      "path": "src/daemon/telemetry-service.mjs",
+      "scope": "plugin",
+      "sha256": "fd64a579194b02fa8e00414660c13d9c8d612b15674549801080954751baecde",
+      "size": 34472,
+      "required": true
+    },
+    {
+      "path": "src/daemon/telemetry-subsystem.mjs",
+      "scope": "plugin",
+      "sha256": "c4f30cbb34e8a94140a2fba5d917734b8a1036befbed2178ac884889e222229d",
+      "size": 7808,
+      "required": true
+    },
+    {
+      "path": "src/daemon/uninstall-runner.mjs",
+      "scope": "plugin",
+      "sha256": "27567ac9fd2b4777c77e187e7ee05e30ab85b4d51c86ab22c399604274ea42a1",
+      "size": 5306,
+      "required": true
+    },
+    {
+      "path": "src/daemon/update-storage-subsystem.mjs",
+      "scope": "plugin",
+      "sha256": "a33ebcc657a8a0416153ae85b5b831a4288474fff45d07288cb2e5d340bf55f0",
+      "size": 26126,
+      "required": true
+    },
+    {
+      "path": "src/platform/host-relaunch.cjs",
+      "scope": "plugin",
+      "sha256": "9088463257bc711f3399bba88b6fbaffe2a828cebf3b5ce9c3a44dff78347d3f",
+      "size": 25758,
+      "required": true
+    },
+    {
+      "path": "src/platform/install-manifest.cjs",
+      "scope": "plugin",
+      "sha256": "f186e5e8d3b4d7bc899ce1b52f7d8437c7d3eb1c1abedafb1659d922c303e86d",
+      "size": 23610,
+      "required": true
+    },
+    {
+      "path": "src/platform/linux-desktop.cjs",
+      "scope": "plugin",
+      "sha256": "c83ed235cc3f3715b9340c6743597bec8e9906b891979f5a467d66c03e53d7c5",
+      "size": 18404,
+      "required": true
+    },
+    {
+      "path": "src/platform/locale-dialog.cjs",
+      "scope": "plugin",
+      "sha256": "b0aa05d81c6ecea88bbaf8c1a94d9452204cdc4afd62f139cdd4b0b2cdc41157",
+      "size": 10452,
+      "required": true
+    },
+    {
+      "path": "src/platform/process-probe.cjs",
+      "scope": "plugin",
+      "sha256": "621e72a4e3c3a95d39530aa2f08b3a62d592730d8008c5a8c43250b505144e97",
+      "size": 14427,
+      "required": true
+    },
+    {
+      "path": "src/platform/relaunch-helper.cjs",
+      "scope": "plugin",
+      "sha256": "d259053304aca84d499e038a36ec03dcb8dc4e7200ec478f5ccd618d7b184d3d",
+      "size": 24227,
+      "required": true
+    },
+    {
+      "path": "src/platform/repo-sync.cjs",
+      "scope": "plugin",
+      "sha256": "f4b3be595cdc2415064d72b8f5b199f3cfaceb9588a4eb90764964444eee7fa9",
+      "size": 20267,
+      "required": true
+    },
+    {
+      "path": "src/platform/run-in-bg-recovery.cjs",
+      "scope": "plugin",
+      "sha256": "ae02880854de46cb3bf534bf3718f60490038b74afe68921f09bbcea6d1f35f7",
+      "size": 8383,
+      "required": true
+    },
+    {
+      "path": "src/platform/shortcut-flags.cjs",
+      "scope": "plugin",
+      "sha256": "15f55811f8ab20fd0847b5ccdf911155757a1e6cf18fbf87f1c647867fcb0eb6",
+      "size": 7437,
+      "required": true
+    },
+    {
+      "path": "src/platform/shortcut-guard.cjs",
+      "scope": "plugin",
+      "sha256": "a3fbbd06a842050e7355cb445b7c3a7ae3254c53295a07c82c1e9d9b98943058",
+      "size": 6766,
+      "required": true
+    },
+    {
+      "path": "src/platform/win-lnk.cjs",
+      "scope": "plugin",
+      "sha256": "69783f9aa7d65888f112b41990e506b9d555f09fda04574964464cb9381cab37",
+      "size": 28931,
+      "required": true
+    },
+    {
+      "path": "src/runtime/dom-bus.js",
+      "scope": "plugin",
+      "sha256": "0255fe810bdd6e78130949a9b717c4da865577465f3f7a79834f90379ca05e61",
+      "size": 30245,
+      "required": true
+    },
+    {
+      "path": "src/runtime/font-customizer.js",
+      "scope": "plugin",
+      "sha256": "a00e633686c364c1d60bc0635744b08a6bc2bd482c96e609c847a106b0c87d50",
+      "size": 10805,
+      "required": true
+    },
+    {
+      "path": "src/runtime/home-studio-storage.js",
+      "scope": "plugin",
+      "sha256": "7de0455eb12fcf2b1b6c11b71412b0a0cbd5301a0856063805cd1949aca2657f",
+      "size": 9263,
+      "required": true
+    },
+    {
+      "path": "src/runtime/i18n-ext-beta4.js",
+      "scope": "plugin",
+      "sha256": "162edfdbe9dcd7234eb62641bc2eeb4af014cc1491630b502b8b858367d29cb4",
+      "size": 23781,
+      "required": true
+    },
+    {
+      "path": "src/runtime/i18n-tr-locale.js",
+      "scope": "plugin",
+      "sha256": "78a6f4d63d200b3679aae4147268903670be792f7dbdc6b2265e6bd66da5ea2e",
+      "size": 21800,
+      "required": true
+    },
+    {
+      "path": "src/runtime/mascot-hop-transition.js",
+      "scope": "plugin",
+      "sha256": "e1aa6a65089724b1951dda7f8fe5810100b460ee7a896ea2e9806a936cee918e",
+      "size": 40768,
+      "required": true
+    },
+    {
+      "path": "src/runtime/reduced-motion-guard.js",
+      "scope": "plugin",
+      "sha256": "3eac5a052c5b9e4c4d1c5f26413eabcf5afd626e88d644e64e8e79b643dc7838",
+      "size": 5569,
+      "required": true
+    },
+    {
+      "path": "src/runtime/ripple-worker.js",
+      "scope": "plugin",
+      "sha256": "7a015b952a67af5eaa3896641b10f36ab947428688dece52171f57ab36199c39",
+      "size": 27885,
+      "required": true
+    },
+    {
+      "path": "src/runtime/settings-ext-beta4.js",
+      "scope": "plugin",
+      "sha256": "1c78e67b489a07f28b70682b4339584ffedaca575b8746bdaaeb059d8a2092e4",
+      "size": 33633,
+      "required": true
+    },
+    {
+      "path": "src/security/net-guard.mjs",
+      "scope": "plugin",
+      "sha256": "c2829bbf2f59570444a44bd389c7faf6c744582c293a66c57d41edeb5269de47",
+      "size": 12965,
+      "required": true
+    },
+    {
+      "path": "src/security/win-picker.mjs",
+      "scope": "plugin",
+      "sha256": "dfb76eacdf18d1e9de507d2fc785ca4a913b90ba429f89dfd284d84abe0a60d5",
+      "size": 2452,
+      "required": true
+    },
+    {
+      "path": "src/utils/fs-safe.cjs",
+      "scope": "plugin",
+      "sha256": "e8335be3a85249bbd289419d1b7ccf26b19d3123af49182be4221da8093ce44d",
+      "size": 6925,
+      "required": true
+    },
+    {
+      "path": "src/utils/install-summary-i18n.cjs",
+      "scope": "plugin",
+      "sha256": "dd0393a66238cdc61f6dbb0d0888b9e0ef915fc2bc6fef708434455b95349dfa",
+      "size": 23054,
+      "required": true
+    },
+    {
+      "path": "src/utils/service-locale.cjs",
+      "scope": "plugin",
+      "sha256": "3ddd6ccd17b2a796d19e1d968d0ee78f0ebe011db40e18eae7d177f2b79afde5",
+      "size": 5492,
+      "required": true
+    },
+    {
+      "path": "src/utils/service-messages-archive-cli.cjs",
+      "scope": "plugin",
+      "sha256": "544b123a3114f2534192de973331e1a73e71321e4cb98da9ea4eb1baceb71b9e",
+      "size": 17914,
+      "required": true
+    },
+    {
+      "path": "src/utils/service-messages-core.cjs",
+      "scope": "plugin",
+      "sha256": "b797038a44d2f146b8cc14d2b1a0542ed8098dcb8cacab1e4afd1e50ce52caca",
+      "size": 22004,
+      "required": true
+    },
+    {
+      "path": "src/utils/service-messages-storage.cjs",
+      "scope": "plugin",
+      "sha256": "9d1c95359b0b0a95b2c4343a9ee49621c2d13e53e162f1d81f4d3b39c71dce3c",
+      "size": 25131,
+      "required": true
+    },
+    {
+      "path": "src/utils/sync-manifest.cjs",
+      "scope": "plugin",
+      "sha256": "2a0ae425e3dd2f58f68d966eff869b06b7dec264e9d57921c104bc11553a12aa",
+      "size": 7142,
+      "required": true
+    },
+    {
+      "path": "stream-choreography.js",
+      "scope": "plugin",
+      "sha256": "d0afc343c3256dfd2a65624b528053ddca6d51b80a9fc2574a29e5053917e006",
+      "size": 66297,
+      "required": true
+    },
+    {
+      "path": "style.css",
+      "scope": "plugin",
+      "sha256": "7b34de940683902b7f3696bbd09db3f71c9d6beff1a9ccca05761da3987c27c9",
+      "size": 203012,
+      "required": true
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "scope": "plugin",
+      "sha256": "21485d4bf02e2361092406946f57bc9a30a6d1ba5c6631efda644b37529d4bb6",
+      "size": 7430,
+      "required": true
+    },
+    {
+      "path": "tools/install-plugin.cjs",
+      "scope": "plugin",
+      "sha256": "312fe2835d15b725da49424b0bfbc2cb6700e3ba8d702b0a16de63b68db611a3",
+      "size": 86199,
+      "required": true
+    },
+    {
+      "path": "ui-runtime.js",
+      "scope": "plugin",
+      "sha256": "3215d3201dcf1cbf42a4cff4e4e2aeceff98786f99ab92a838b7dee2b6ed2a2e",
+      "size": 150487,
+      "required": true
+    },
+    {
+      "path": "usage-core.js",
+      "scope": "plugin",
+      "sha256": "4b630e0fea7d18eb11ab30d8d227d499ba80a443116a3f019eba0a45ed6948f6",
+      "size": 31063,
+      "required": true
+    },
+    {
+      "path": "vendor/clawd-mascot/octopath-stage-webgl.js",
+      "scope": "plugin",
+      "sha256": "b24d357497a3eed9ba3804df7896eb2ee253ee7665bfc5ed5494c37ed562d100",
+      "size": 83926,
+      "required": true
+    },
+    {
+      "path": "vendor/clawd-mascot/tavern-atlas-data.js",
+      "scope": "plugin",
+      "sha256": "a47d68f511b70d663405d0b1ba6bc6d448e9c30c212279337579e45d188c6fba",
+      "size": 236452,
+      "required": true
+    },
+    {
+      "path": "vendor/effort-slider/effort-i18n.js",
+      "scope": "plugin",
+      "sha256": "927320299ddae5d4a0eeb5fd4f6336b3a4dc1e9f8c67096e88c356ed08eb2655",
+      "size": 5498,
+      "required": true
+    },
+    {
+      "path": "vendor/effort-slider/slider-coexist.js",
+      "scope": "plugin",
+      "sha256": "e9b2732c9724175d85757e252318210372f456fcc45c4532c091caba9d3eca2f",
+      "size": 18321,
+      "required": true
+    },
+    {
+      "path": "vendor/effort-slider/upstream-client.js",
+      "scope": "plugin",
+      "sha256": "023691dc582732fd5bb421fe7c64579c95a7ae45498a4ffa7f8351bb220f9817",
+      "size": 139173,
+      "required": true
+    },
+    {
+      "path": "vendor/host-i18n/host-i18n-runtime.js",
+      "scope": "plugin",
+      "sha256": "030701a109504eee2f7faf514fed059bdc95bf73d086d30ef50ab931a76d54b7",
+      "size": 141523,
+      "required": true
+    },
+    {
+      "path": "vendor/host-i18n/reverse-patterns.js",
+      "scope": "plugin",
+      "sha256": "feb7d1e9478a3ce6a57bf56dc37cdec4a4d3392443a19e2a675adf3493452ec9",
+      "size": 35130,
+      "required": true
+    },
+    {
+      "path": "vendor/host-i18n/swarm-i18n-runtime.js",
+      "scope": "plugin",
+      "sha256": "8c8421366f4bbd4be694f6dddb3d1cca9d0c9cb454a44e1a9d0da6e20abff87f",
+      "size": 35731,
+      "required": true
+    },
+    {
+      "path": "vendor/host-i18n/swarm-tr.json",
+      "scope": "plugin",
+      "sha256": "2e2b94ae8b8f0896a2822e22b0461b8555866305d3d4bc73d2cc25ba2bf7e839",
+      "size": 15558,
+      "required": true
+    },
+    {
+      "path": "vendor/host-i18n/swarm-zh-CN.json",
+      "scope": "plugin",
+      "sha256": "b86a3cf01fb6798347b77e44f71eb4c5c44b336f5d2e8add351bf07267bf6240",
+      "size": 14717,
+      "required": true
+    },
+    {
+      "path": "vendor/host-i18n/tr.json",
+      "scope": "plugin",
+      "sha256": "72b908d2ce2028224bb5db4b00197e721beb62148b951463e79eb15791240b84",
+      "size": 524476,
+      "required": true
+    },
+    {
+      "path": "vendor/host-i18n/zh-CN.json",
+      "scope": "plugin",
+      "sha256": "45b0680b06643ee32087710ea6490e9b4c96ca940624e897d3cba94b72dc271f",
+      "size": 461042,
+      "required": true
+    },
+    {
+      "path": "vendor/inline-diff/inline-diff-client.js",
+      "scope": "plugin",
+      "sha256": "5fdcb2e40053398760e841da00f5e14cbb9af7e40f2106fcf7e85ba44d1e5141",
+      "size": 68952,
+      "required": true
+    },
+    {
+      "path": "vendor/omni-viewer/omni-client.js",
+      "scope": "plugin",
+      "sha256": "8ac1c0491fdeee48b5feca36992bad5bb5f13c8db5594d50b0d23bc6a44e9a7d",
+      "size": 132598,
+      "required": true
+    },
+    {
+      "path": "vendor/omni-viewer/omni-server.mjs",
+      "scope": "plugin",
+      "sha256": "bd174a4ddb6c2066c1ee67c1141ca315fee5eb61dfd82c7eb147fa2c5b7f7ec5",
+      "size": 52479,
+      "required": true
+    },
+    {
+      "path": "vendor/omni-viewer/workbench-i18n-tr.mjs",
+      "scope": "plugin",
+      "sha256": "e655bc88dc74da169f5f406540b55d2343560aee10f5e0782a1cbd2f9f4ed2fa",
+      "size": 1582,
+      "required": true
+    },
+    {
+      "path": "vendor/omni-viewer/workbench-page.mjs",
+      "scope": "plugin",
+      "sha256": "cdf2428f7b1c38e3b72384412b9ffe4b82464b2ecb4a76baf33d91960790cca4",
+      "size": 116977,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/audio-fx.js",
+      "scope": "plugin",
+      "sha256": "4a63607e6b214a3db938a930053e7054361412fcf14e62b22e169db826c42d09",
+      "size": 27849,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/bento-ui.js",
+      "scope": "plugin",
+      "sha256": "fb65fe73e73f4301a12676a7e122121d176d7a0ad4e9ce84bb1a92936916c424",
+      "size": 194387,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/host-bridge.js",
+      "scope": "plugin",
+      "sha256": "336c772c727217e6c23c718493d7bf1491f0c1ea6d1d29721d0fd2c9112f1aa8",
+      "size": 72878,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/keyboard-3d-gl.js",
+      "scope": "plugin",
+      "sha256": "5e4c7d024256a85cf150746cc54ab72e9dbb3452fc44070b568a42ab1c4543f9",
+      "size": 571967,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/model-catalog.js",
+      "scope": "plugin",
+      "sha256": "e8740b4b13bc895a79a18702e30ce98676c2e01eec28fcc59932f5c8e8b0cc0c",
+      "size": 70612,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/oled-cyber-screen.js",
+      "scope": "plugin",
+      "sha256": "023ff73b8273d15f843503a3bb26076cbad37b506cba5e04a981884dbefb70c8",
+      "size": 123152,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/orch-live-badge.js",
+      "scope": "plugin",
+      "sha256": "f71df1932e7ee3eacacd18a2dc6806fd462bef5b23e484c0d90727bea0b5e0d3",
+      "size": 10075,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/pbr-grain-assets.js",
+      "scope": "plugin",
+      "sha256": "42bb4854a3be43537f2c29a5218b5670bfd3a420028e3c6067fab994a3132a53",
+      "size": 280499,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/periodic-2d-picker.js",
+      "scope": "plugin",
+      "sha256": "d27ead289b452268fbc5cc6e338c49fbf18e5381266180bb3d098447c9c1f493",
+      "size": 35461,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/periodic-2d-style.js",
+      "scope": "plugin",
+      "sha256": "b741f276b7a3f8509dbd576ee3466fab75c592dc3cf34ad62f867fe3bed7cad4",
+      "size": 38153,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/periodic-2d-sync.js",
+      "scope": "plugin",
+      "sha256": "6a1225903119ee815233ae9892989d94bf24b2f1516e4b43fbf7ec576031f73f",
+      "size": 16439,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/periodic-2d-view.js",
+      "scope": "plugin",
+      "sha256": "0054de6827d9e0c235858d84c67b3de773d612eeba5a68a1240c91339a8cb995",
+      "size": 39730,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/periodic-i18n-9loc.js",
+      "scope": "plugin",
+      "sha256": "c55fab93f85d623b606f8a491b9b3a3d3274f31dff804ec7ae440262b318917c",
+      "size": 22545,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/periodic-picker-stub.js",
+      "scope": "plugin",
+      "sha256": "4372279c8450c59f312cbd0547ca9f7e2b2bd27423ed24d25f1494d83af73af6",
+      "size": 2045,
+      "required": true
+    },
+    {
+      "path": "vendor/periodic-picker/periodic-picker.js",
+      "scope": "plugin",
+      "sha256": "67d99891dee30d44e36ed0f4b3612e1f648ddc0a39c9ce1bae22f1d756934e83",
+      "size": 312729,
+      "required": true
+    },
+    {
+      "path": "vendor/project-partitions/partitions-client.js",
+      "scope": "plugin",
+      "sha256": "140670dbc4464a930332159a6a3f664ad2c368e27db262f5618c5b87dacfd130",
+      "size": 37792,
+      "required": true
+    },
+    {
+      "path": "vendor/project-partitions/partitions-host.js",
+      "scope": "plugin",
+      "sha256": "0d1fcecffdd6e2c2cfd6807f2853e3198d2a601e06782a7bf7a5a349aba6b603",
+      "size": 20000,
+      "required": true
+    },
+    {
+      "path": "vendor/project-partitions/partitions-ui.js",
+      "scope": "plugin",
+      "sha256": "4daf466304b72d7a8582951101729f8ee62e8203cbb7a9f218af733ffaf46978",
+      "size": 36102,
+      "required": true
+    },
+    {
+      "path": "vendor/prompt-suggester/suggester-client.js",
+      "scope": "plugin",
+      "sha256": "73e993de74dff0e4ce700218a3fba39e469680e783cd909491a4b46216b222e7",
+      "size": 53253,
+      "required": true
+    },
+    {
+      "path": "vendor/prompt-suggester/suggester-service.mjs",
+      "scope": "plugin",
+      "sha256": "75efec846fdc157070676a43c7688bb6903d04b054ac4b2adbd378fdf1743ca7",
+      "size": 36342,
+      "required": true
+    },
+    {
+      "path": "vendor/prompt-suggester/suggester-settings-ui.js",
+      "scope": "plugin",
+      "sha256": "6489824b03e1d6cacd1f018c0873e3aeebc2fcf5edd2c503dd96fbb896ca6849",
+      "size": 49937,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/compat/platform.mjs",
+      "scope": "plugin",
+      "sha256": "b28e4eba6e9d95b7f68453bd7c0da2b67089c78e590c5d03325d7a819c7e5477",
+      "size": 3723,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/inline-fallback.js",
+      "scope": "plugin",
+      "sha256": "b2685dbf504403a3533fa993d560560eecc728cbc7185d3de7e4aac58e8d2177",
+      "size": 57584,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/background-statistics.mjs",
+      "scope": "plugin",
+      "sha256": "0f102501b60ca1b7fa012d01990f614a814e1e7ca0cd2e9dfe8bbda3d2a0d10d",
+      "size": 7382,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/background-worker.mjs",
+      "scope": "plugin",
+      "sha256": "b5aa1e8392fd7acc15806abe8f5ea7f2a982d65ac8d0482a8063a56b84b8fe41",
+      "size": 8008,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/client.mjs",
+      "scope": "plugin",
+      "sha256": "3088c94a7ace13acdcc80c6f57a19fdc1175e4554e1194af66e3a1d792ac73da",
+      "size": 37115,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/collection-state.mjs",
+      "scope": "plugin",
+      "sha256": "8177320d539ce43c0e128f8ff84b21143e276645bcb84fbb9678d0908efd27ed",
+      "size": 1284,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/context.mjs",
+      "scope": "plugin",
+      "sha256": "b52ee68a97f8bb4276f613f4e4edd6a2144ace164fda44ebea8cd3a5a2a59c95",
+      "size": 6279,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/delegated-usage.mjs",
+      "scope": "plugin",
+      "sha256": "101692c4461998976fc38829d93538b9ce882264501ce1dc4604225bb680dcd7",
+      "size": 9752,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/delegation.mjs",
+      "scope": "plugin",
+      "sha256": "f72f4515b243f4113f3021c732013763ab04349e394cca185e52a1597c468df4",
+      "size": 1518,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/discovery.mjs",
+      "scope": "plugin",
+      "sha256": "fd4844ed080a1a55df5e832bf7eea916dcb74ca18b1c8b21ccdb609f9afa9107",
+      "size": 16769,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/disk-statistics.mjs",
+      "scope": "plugin",
+      "sha256": "46bb8812b40ddec5fda4236e22eb36ce43290cadfc93aa3254610b43d818b27a",
+      "size": 12683,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/history.mjs",
+      "scope": "plugin",
+      "sha256": "aa033953e03a9d100b9f91f1ab9ab573b91101a8721596826d2cfc7758a12ecd",
+      "size": 13889,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/local-conversations.mjs",
+      "scope": "plugin",
+      "sha256": "7641d9078bc61a016405ea71d2ad89fc622be71f8d954c3005135a615dfb0ef2",
+      "size": 4110,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/metrics.mjs",
+      "scope": "plugin",
+      "sha256": "74ab0ab1a407e0489d4d44b34391c3a823483343859eacec7446dd17fafc104b",
+      "size": 32043,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/rate-quality.mjs",
+      "scope": "plugin",
+      "sha256": "f2ca11ae6a54a1ce327ba1f0f54ad08da714fab8aa115b0518b1d45d3150c50b",
+      "size": 2354,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/renderer-rpc-adapter.mjs",
+      "scope": "plugin",
+      "sha256": "90297bcf89c7089aca9513586f59c8895d0ec4cf9d3ffa50f5b82c14c335d472",
+      "size": 74691,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/store.mjs",
+      "scope": "plugin",
+      "sha256": "fdf9d7bffc9876f20009c36fc1765e6cee14ada815df7cf0573682648e9ca76c",
+      "size": 28071,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/task-usage.mjs",
+      "scope": "plugin",
+      "sha256": "0cc962253b3d519b4691231be761f4b3284615ffec67bfdc0b6c82ec67ef8239",
+      "size": 11182,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/trajectory-json.mjs",
+      "scope": "plugin",
+      "sha256": "83ce3ab93c40144172806df05dbac8934d7651e072c207289b01be23bb51f720",
+      "size": 11681,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/trajectory-reader.mjs",
+      "scope": "plugin",
+      "sha256": "7a1405b356fd7841a0d29a9bb7a1fcd0ad0606deddd370ff0e3b4a4408ce5c19",
+      "size": 12215,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/transcript.mjs",
+      "scope": "plugin",
+      "sha256": "c1801f51ef7be8ba59bfe49d869ac37d06b573ae34f4842428cc599c95680957",
+      "size": 12642,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/usage-disk-worker.mjs",
+      "scope": "plugin",
+      "sha256": "b80ae2465b43d3392cad340cfcdec3f28a87edd6615d837a11a9d7c97066e867",
+      "size": 10880,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/usage-keys.mjs",
+      "scope": "plugin",
+      "sha256": "36ae392ae5404acf89a5f9682ff62ba264de7c55642e2835c62013be3315897c",
+      "size": 2051,
+      "required": true
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/usage.mjs",
+      "scope": "plugin",
+      "sha256": "231417afc507a530ca35dd37be220d981632b944736404c8fb99dc64c4e5265b",
+      "size": 62178,
+      "required": true
+    },
+    {
+      "path": "vendor/sidebar-studio/greetings-tr.mjs",
+      "scope": "plugin",
+      "sha256": "5a2c344ada49b0801a3b99318284c4a406fd0d928dc5f3a8bbd652be664148cb",
+      "size": 1063,
+      "required": true
+    },
+    {
+      "path": "vendor/sidebar-studio/live-host-adapter.mjs",
+      "scope": "plugin",
+      "sha256": "7fa7d97dbd72980e36e20a5d98a5e81aef448b1176b56f7487274e8d560e71cc",
+      "size": 28781,
+      "required": true
+    },
+    {
+      "path": "vendor/sidebar-studio/sidebar-client.js",
+      "scope": "plugin",
+      "sha256": "e5d5c897c87d4f33c34455ab7e4f5fe6ec32ec9e9e8761f5fa87953cf4cecde2",
+      "size": 287662,
+      "required": true
+    },
+    {
+      "path": "vendor/sidebar-studio/sidebar-i18n.json",
+      "scope": "plugin",
+      "sha256": "e0ec7e0dd01aca073cd539dfef007715f557af3791909e636945c8600bc2a42a",
+      "size": 127614,
+      "required": true
+    },
+    {
+      "path": "vendor/sidebar-studio/sidebar-service.mjs",
+      "scope": "plugin",
+      "sha256": "6849e5c48b4f9838cc1666c8743297602382513b2c5591e36eec85b7d0d32a37",
+      "size": 168424,
+      "required": true
+    },
+    {
+      "path": "vendor/sidebar-studio/state-machine.mjs",
+      "scope": "plugin",
+      "sha256": "de06e8abf7b0b7c276f2f12a3da8c6f8b8791717348f0fdd8e1dc5abb8b9cbc8",
+      "size": 104691,
+      "required": true
+    },
+    {
+      "path": "vendor/thought-translator/machine-translate-client.mjs",
+      "scope": "plugin",
+      "sha256": "7f71ab73773d0750ac654cce407b5ca77af3c29d5e48b814be33a9f3ec957868",
+      "size": 22055,
+      "required": true
+    },
+    {
+      "path": "vendor/thought-translator/sse-delta-scanner.mjs",
+      "scope": "plugin",
+      "sha256": "51c43dd00678dc83d3b35584024eb355a5bf58a1809627feb1dbfa2550783aa3",
+      "size": 3042,
+      "required": true
+    },
+    {
+      "path": "vendor/thought-translator/thought-client.js",
+      "scope": "plugin",
+      "sha256": "158e6ae3b4530ed35e9446efc4cb25f85ac7c279805670ac1e8bf6c0c4df31ea",
+      "size": 164334,
+      "required": true
+    },
+    {
+      "path": "vendor/thought-translator/thought-settings-ui.js",
+      "scope": "plugin",
+      "sha256": "d978c1020f7704a69f1174f762f1c976f412266d3925e1a61141bb41d5c2af4e",
+      "size": 108584,
+      "required": true
+    },
+    {
+      "path": "vendor/thought-translator/tool-step-verbs.js",
+      "scope": "plugin",
+      "sha256": "f1fe5144d64217291c8c70c97280bf9b702bdd8d869389a224f5cc1e881f5b44",
+      "size": 6025,
+      "required": true
+    },
+    {
+      "path": "vendor/thought-translator/translator-service.mjs",
+      "scope": "plugin",
+      "sha256": "171a86862b6f849fdc723e82eab4a733c30f717db955987de5518a1d8c406136",
+      "size": 175032,
+      "required": true
+    },
+    {
+      "path": "vendor/wallpaper/wallpaper-client.js",
+      "scope": "plugin",
+      "sha256": "860594063f7e3f19659d62aed9083bd5864ded819ac651f9c7d806b38e148087",
+      "size": 35855,
+      "required": true
+    },
+    {
+      "path": "vendor/wallpaper/wallpaper-service.mjs",
+      "scope": "plugin",
+      "sha256": "299493e500589f02f5936f40112b160d3df299b8332d846b194a2bd7b8fab2f8",
+      "size": 57842,
+      "required": true
+    },
+    {
+      "path": "vendor/wallpaper/wallpaper-settings-ui.js",
+      "scope": "plugin",
+      "sha256": "829934a031eef571cbb9ea9027bdbda57fa7b35b27050257b7d27ae82cb69335",
+      "size": 40684,
+      "required": true
+    },
+    {
+      "path": "vial-core.js",
+      "scope": "plugin",
+      "sha256": "ffa11cb4d618d3b91c3617325c0d3fb5108d393adf604bb91027b4ff6ef3bbdb",
+      "size": 74664,
+      "required": true
+    },
+    {
+      "path": "workbench/app.js",
+      "scope": "plugin",
+      "sha256": "1f472e795a3c2d28aed9cc5c0e93221cbf191a267e743dc94a28e03d977b3d0d",
+      "size": 224670,
+      "required": true
+    }
+  ]
+}
