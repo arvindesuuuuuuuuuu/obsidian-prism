@@ -264,7 +264,7 @@ export async function executeAccountAction(action, rawInput = {}, { rootDir = ''
   if (action === 'account-prepare-signin') {
     const args = ['prepare-signin'];
     if (noReload) args.push('--no-reload');
-    if (useRestart) args.push('--restart');
+    else args.push('--restart');
     args.push('--json');
     const prepRes = await runSwitcherCli(scriptInfo, args, 25000);
     return {
